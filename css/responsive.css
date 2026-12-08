@@ -2,28 +2,38 @@
 /* ==========================================
    VEXTON CORP
    RESPONSIVE STYLESHEET
+   BUYER REPRESENTATION WEBSITE
 ========================================== */
 
 
 /* ==========================================
-   LARGE TABLETS
+   LARGE DESKTOP / SMALL LAPTOP
 ========================================== */
 
 @media (max-width: 1200px) {
+
+    /* NAVIGATION */
 
     .navbar {
         padding: 28px 50px;
     }
 
-    .hero h1,
+    /* HERO */
+
+    .hero h1 {
+        font-size: 72px;
+    }
+
     .page-hero h1 {
         font-size: 64px;
     }
 
     .hero p,
     .page-hero p {
-        font-size: 21px;
+        font-size: 20px;
     }
+
+    /* HOMEPAGE */
 
     .introduction,
     .services,
@@ -39,6 +49,14 @@
         font-size: 48px;
     }
 
+    .cta h2 {
+        font-size: 52px;
+    }
+
+    .services-grid {
+        gap: 20px;
+    }
+
 }
 
 
@@ -48,8 +66,10 @@
 
 @media (max-width: 992px) {
 
+    /* NAVIGATION */
+
     .navbar {
-        padding: 25px 35px;
+        padding: 24px 35px;
     }
 
     .logo {
@@ -58,8 +78,14 @@
     }
 
     .nav-links {
-        gap: 28px;
+        gap: 25px;
     }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    /* HERO */
 
     .hero h1,
     .page-hero h1 {
@@ -68,21 +94,29 @@
 
     .hero p,
     .page-hero p {
-        font-size: 20px;
+        font-size: 19px;
     }
 
-    .cards,
-    .timeline-items,
+    /* EXISTING PAGES */
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .timeline-items {
+        grid-template-columns: 1fr;
+    }
+
     .contact-grid {
         grid-template-columns: 1fr;
     }
 
     .footer-container {
-        flex-direction: column;
-        gap: 45px;
+        gap: 40px;
+        flex-wrap: wrap;
     }
 
-    /* HOMEPAGE */
+    /* HOMEPAGE SECTIONS */
 
     .introduction,
     .services,
@@ -102,28 +136,39 @@
         font-size: 48px;
     }
 
+    /* SERVICES */
+
     .services-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 18px;
     }
 
     .service-item {
         padding: 32px;
+        min-height: 220px;
     }
 
 }
 
 
 /* ==========================================
-   MOBILE
+   MOBILE / SMALL TABLETS
 ========================================== */
 
 @media (max-width: 768px) {
 
+    /* NAVIGATION */
+
     .navbar {
         flex-direction: column;
+        justify-content: center;
         gap: 18px;
-        padding: 22px;
+        padding: 22px 20px;
+    }
+
+    .logo {
+        font-size: 21px;
+        letter-spacing: 5px;
     }
 
     .nav-links {
@@ -132,54 +177,37 @@
         justify-content: center;
     }
 
+    /* HERO */
+
     .hero,
     .page-hero {
-        padding: 180px 25px 80px;
+        padding: 180px 25px 85px;
+        min-height: 85vh;
     }
 
     .hero h1,
     .page-hero h1 {
         font-size: 46px;
+        line-height: 1.1;
     }
 
     .hero p,
     .page-hero p {
         font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .hero .subtitle,
+    .page-hero .subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
     }
 
     .button {
         padding: 16px 36px;
     }
 
-    .about-text {
-        font-size: 18px;
-    }
-
-    .section-title h2 {
-        font-size: 40px;
-    }
-
-    .card {
-        padding: 32px;
-    }
-
-    .contact-card {
-        padding: 35px;
-    }
-
-    .contact-card h2 {
-        font-size: 28px;
-    }
-
-    .legal-content {
-        padding: 40px;
-    }
-
-    footer {
-        padding: 60px 35px 30px;
-    }
-
-    /* HOMEPAGE */
+    /* HOMEPAGE SECTIONS */
 
     .introduction,
     .services,
@@ -192,11 +220,13 @@
     .services h2,
     .approach h2 {
         font-size: 38px;
+        line-height: 1.2;
         letter-spacing: -1px;
     }
 
     .cta h2 {
         font-size: 40px;
+        line-height: 1.2;
     }
 
     .introduction p,
@@ -206,6 +236,16 @@
         font-size: 16px;
         line-height: 1.85;
     }
+
+    .introduction .subtitle,
+    .services .subtitle,
+    .approach .subtitle,
+    .cta .subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    /* SERVICES */
 
     .services-content > p {
         margin-bottom: 40px;
@@ -227,6 +267,67 @@
 
     .service-item p {
         font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* EXISTING PAGES */
+
+    .about-section,
+    .principles,
+    .timeline {
+        padding: 85px 0;
+    }
+
+    .about-text {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .section-title {
+        margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+        font-size: 40px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 32px;
+    }
+
+    .timeline-item {
+        padding: 28px;
+    }
+
+    .contact-card {
+        padding: 35px;
+    }
+
+    .contact-card h2 {
+        font-size: 28px;
+    }
+
+    .legal-content {
+        padding: 40px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 60px 35px 30px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        margin-top: 45px;
     }
 
 }
@@ -238,56 +339,57 @@
 
 @media (max-width: 480px) {
 
-    .hero h1,
-    .page-hero h1 {
-        font-size: 36px;
-    }
+    /* NAVIGATION */
 
-    .hero p,
-    .page-hero p {
-        font-size: 17px;
+    .navbar {
+        padding: 20px 16px;
+        gap: 16px;
     }
 
     .logo {
         font-size: 18px;
-        letter-spacing: 3px;
+        letter-spacing: 4px;
     }
 
     .nav-links {
-        gap: 15px;
+        gap: 17px;
     }
 
     .nav-links a {
         font-size: 14px;
     }
 
-    .section-title h2 {
-        font-size: 32px;
-    }
-
-    .legal-content {
-        padding: 28px;
-    }
-
-    .legal-content h2 {
-        font-size: 28px;
-    }
-
-    .contact-card {
-        padding: 28px;
-    }
-
-    .card {
-        padding: 28px;
-    }
-
-    /* HOMEPAGE */
+    /* HERO */
 
     .hero,
     .page-hero {
-        padding-left: 20px;
-        padding-right: 20px;
+        padding: 165px 20px 70px;
     }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: clamp(34px, 9vw, 40px);
+        line-height: 1.12;
+    }
+
+    .hero p,
+    .page-hero p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .hero .subtitle,
+    .page-hero .subtitle {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+
+    .button {
+        padding: 15px 30px;
+        font-size: 14px;
+    }
+
+    /* HOMEPAGE */
 
     .introduction,
     .services,
@@ -300,10 +402,21 @@
     .services h2,
     .approach h2 {
         font-size: 33px;
+        line-height: 1.2;
+        letter-spacing: -.8px;
     }
 
     .cta h2 {
         font-size: 35px;
+        line-height: 1.2;
+    }
+
+    .introduction p,
+    .services-content > p,
+    .approach p,
+    .cta p {
+        font-size: 15px;
+        line-height: 1.8;
     }
 
     .introduction .subtitle,
@@ -311,38 +424,135 @@
     .approach .subtitle,
     .cta .subtitle {
         font-size: 10px;
-        letter-spacing: 3px;
+        letter-spacing: 2.5px;
+        margin-bottom: 20px;
+    }
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
     }
 
     .service-item {
         padding: 27px;
+        border-radius: 10px;
     }
 
-    .cta .button {
-        margin-top: 30px;
+    .service-item h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .service-item p {
+        font-size: 14px;
+    }
+
+    /* EXISTING PAGES */
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .about-text {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 28px;
+    }
+
+    .contact-card {
+        padding: 28px;
+    }
+
+    .contact-card h2 {
+        font-size: 26px;
+    }
+
+    .legal-content {
+        padding: 28px 22px;
+    }
+
+    .legal-content h2 {
+        font-size: 26px;
+    }
+
+    .legal-content p,
+    .legal-content li {
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 50px 25px 25px;
+    }
+
+    .footer-brand h2 {
+        font-size: 21px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
     }
 
 }
 
 
 /* ==========================================
-   HERO ANIMATION
+   EXTRA SMALL DEVICES
 ========================================== */
 
-.hero-content {
-    animation: fadeUp 1.3s ease;
-}
+@media (max-width: 360px) {
 
-@keyframes fadeUp {
-
-    from {
-        opacity: 0;
-        transform: translateY(60px);
+    .logo {
+        font-size: 16px;
+        letter-spacing: 3px;
     }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+    .introduction h2,
+    .services h2,
+    .approach h2 {
+        font-size: 29px;
+    }
+
+    .cta h2 {
+        font-size: 31px;
+    }
+
+    .service-item {
+        padding: 23px;
+    }
+
+}
+
+
+/* ==========================================
+   LANDSCAPE MOBILE
+========================================== */
+
+@media (max-width: 768px) and (orientation: landscape) {
+
+    .hero,
+    .page-hero {
+        min-height: auto;
+        padding-top: 150px;
+        padding-bottom: 70px;
     }
 
 }
